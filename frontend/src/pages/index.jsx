@@ -453,7 +453,7 @@ export default function Index() {
         <a href="/" className="nav-brand">FOSSEE Workshops</a>
         <div className="nav-links">
           <a href="/" className="nav-link">Home</a>
-          <a href="/statistics/" className="nav-link">Statistics</a>
+          <a href="/stats/" className="nav-link">Statistics</a>
           <a href="/workshop/login/" className="nav-link active">Sign In</a>
         </div>
       </nav>
