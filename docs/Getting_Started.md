@@ -36,7 +36,12 @@
 3. Instructors can view and post comments on coordinator's profile from Profile Statistics or Workshop Status page.
 
 
-### Coordinator specific steps
+### How to view frontend changes
 
-1. A coordinator can sent workshop proposal based on his/her convenience under Workshops > Propose a Workshop option.
+Terminal:
+
+cd frontend
+npm run build
+cd ..
+python manage.py runserver 8000
 
